@@ -88,6 +88,6 @@ python build_windows.py
 - راهنمای امنیت: [SECURITY.md](SECURITY.md)
 - تاریخچه نسخه‌ها: [CHANGELOG.md](CHANGELOG.md)
 - گزارش مشکل و پیشنهاد: [GitHub Issues](https://github.com/AmirhoseiNx4/AnyDownload/issues)
-- مخزن رسمی: [amirhoseinteras/downloading-desktop](https://github.com/AmirhoseiNx4/AnyDownload)
+- مخزن رسمی: [AmirhoseiNx4/AnyDownload](https://github.com/AmirhoseiNx4/AnyDownload)
 
 </div>

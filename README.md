@@ -55,7 +55,7 @@ The latest release is designed to present only two downloads:
 | Package | Choose this when | Download |
 | --- | --- | --- |
 | **Setup (.exe)** | You want a normal per-user installation with Desktop and Start Menu shortcuts and an uninstaller. | [Any Download Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
-| **Portable (.zip)** | You want to extract the archive and run AmigaNLoad.exe without installing it. | [Any Download Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
+| **Portable (.zip)** | You want to extract the archive and run the application executable without installing it. | [Any Download Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
 
 The Portable archive contains only the application executable and its two required image assets. It does not include source code, build folders, test logs, or unrelated utilities.
 

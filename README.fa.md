@@ -1,17 +1,17 @@
 <div dir="rtl">
 
 <p align="center">
-  <img src="AmigaNLoad_header_logo.png" alt="AmigaNLoad" width="96">
+  <img src="AmigaNLoad_header_logo.png" alt="Any Download" width="96">
 </p>
 
-# AmigaNLoad
+# Any Download
 ### دانلودر سبک و جمع‌وجور ویدئو و صدا برای ویندوز
 
 لینک را وارد کنید، نوع فایل و کیفیت را انتخاب کنید و دانلود را در پوشه دلخواه خود ذخیره کنید.
 
 ## یک دانلودر ساده، بدون محیط شلوغ
 
-AmigaNLoad یک برنامه دسکتاپ ویندوز برای دریافت ویدئو و فایل صوتی از وب‌سایت‌های پشتیبانی‌شده است. برنامه با استفاده از yt-dlp لینک را بررسی می‌کند، اطلاعات رسانه و حجم تقریبی را نمایش می‌دهد و فایل انتخاب‌شده را روی کامپیوتر شما ذخیره می‌کند.
+Any Download یک برنامه دسکتاپ ویندوز برای دریافت ویدئو و فایل صوتی از وب‌سایت‌های پشتیبانی‌شده است. برنامه با استفاده از yt-dlp لینک را بررسی می‌کند، اطلاعات رسانه و حجم تقریبی را نمایش می‌دهد و فایل انتخاب‌شده را روی کامپیوتر شما ذخیره می‌کند.
 
 برای استفاده از خود برنامه به حساب کاربری، اشتراک یا فضای ابری نیازی ندارید. برای دریافت فایل از اینترنت، اتصال اینترنت لازم است.
 
@@ -32,7 +32,7 @@ AmigaNLoad یک برنامه دسکتاپ ویندوز برای دریافت و�
 سه محل زیر برای اسکرین‌شات‌های واقعی برنامه آماده شده‌اند. پس از دریافت تصاویر، نمونه‌های فعلی با اسکرین‌شات‌های اصلی جایگزین می‌شوند.
 
 <p align="center">
-  <img src="docs/screenshots/amiganload-main-placeholder.svg" alt="تصویر پنجره اصلی AmigaNLoad" width="32%">
+  <img src="docs/screenshots/amiganload-main-placeholder.svg" alt="تصویر پنجره اصلی Any Download" width="32%">
   <img src="docs/screenshots/amiganload-format-placeholder.svg" alt="تصویر انتخاب کیفیت ویدئو و صدا" width="32%">
   <img src="docs/screenshots/amiganload-history-placeholder.svg" alt="تصویر تاریخچه دانلودها" width="32%">
 </p>
@@ -43,8 +43,8 @@ AmigaNLoad یک برنامه دسکتاپ ویندوز برای دریافت و�
 
 | نسخه | مناسب برای | دانلود |
 |---|---|---|
-| **Setup.exe** | نصب معمولی برای کاربر فعلی ویندوز، همراه با میانبر دسکتاپ، منوی Start و حذف نصب | [دانلود AmigaNLoad Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
-| **Portable.zip** | اجرای برنامه بدون نصب؛ فایل ZIP را استخراج و AmigaNLoad.exe را اجرا کنید | [دانلود AmigaNLoad Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
+| **Setup.exe** | نصب معمولی برای کاربر فعلی ویندوز، همراه با میانبر دسکتاپ، منوی Start و حذف نصب | [دانلود Any Download Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
+| **Portable.zip** | اجرای برنامه بدون نصب؛ فایل ZIP را استخراج و AmigaNLoad.exe را اجرا کنید | [دانلود Any Download Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
 
 نسخه Portable فقط فایل اجرایی برنامه و دو تصویر موردنیاز آن را دارد؛ فایل‌های سورس، پوشه‌های ساخت، گزارش تست و ابزارهای غیرضروری داخل آن قرار نمی‌گیرند.
 

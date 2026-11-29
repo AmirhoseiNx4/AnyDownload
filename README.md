@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AmirhoseiNx4/AnyDownload/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/amirhoseinteras/downloading-desktop/tests.yml?branch=main&label=tests" alt="Automated tests"></a>
-  <a href="https://img.shields.io/github/v/release/amirhoseinteras/downloading-desktop?label=latest%20release"><img src="https://img.shields.io/github/v/release/amirhoseinteras/downloading-desktop?label=latest%20release" alt="Latest release"></a>
-  <a href="https://img.shields.io/github/license/amirhoseinteras/downloading-desktop"><img src="https://img.shields.io/github/license/amirhoseinteras/downloading-desktop" alt="GPL-3.0-or-later"></a>
+  <a href="https://github.com/AmirhoseiNx4/AnyDownload/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhoseiNx4/AnyDownload/tests.yml?branch=main&label=tests" alt="Automated tests"></a>
+  <a href="https://img.shields.io/github/v/release/AmirhoseiNx4/AnyDownload?label=latest%20release"><img src="https://img.shields.io/github/v/release/AmirhoseiNx4/AnyDownload?label=latest%20release" alt="Latest release"></a>
+  <a href="https://img.shields.io/github/license/AmirhoseiNx4/AnyDownload"><img src="https://img.shields.io/github/license/AmirhoseiNx4/AnyDownload" alt="GPL-3.0-or-later"></a>
 </p>
 
 ## A straightforward downloader, without a complicated interface
@@ -99,4 +99,4 @@ The published Windows executables are not code-signed. Windows SmartScreen may d
 - Security guidance: [SECURITY.md](SECURITY.md)
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
 - Issues and feedback: [GitHub Issues](https://github.com/AmirhoseiNx4/AnyDownload/issues)
-- Source repository: [amirhoseinteras/downloading-desktop](https://github.com/AmirhoseiNx4/AnyDownload)
+- Source repository: [AmirhoseiNx4/AnyDownload](https://github.com/AmirhoseiNx4/AnyDownload)

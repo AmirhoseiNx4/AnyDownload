@@ -9,8 +9,6 @@
 
 لینک را وارد کنید، نوع فایل و کیفیت را انتخاب کنید و دانلود را در پوشه دلخواه خود ذخیره کنید.
 
-**AmigaNLoad نام جدید برنامه Downloading است.** برای حفظ سازگاری نسخه‌های قبلی، آدرس مخزن GitHub و پوشه دانلود و تاریخچه قدیمی حفظ شده‌اند.
-
 ## یک دانلودر ساده، بدون محیط شلوغ
 
 AmigaNLoad یک برنامه دسکتاپ ویندوز برای دریافت ویدئو و فایل صوتی از وب‌سایت‌های پشتیبانی‌شده است. برنامه با استفاده از yt-dlp لینک را بررسی می‌کند، اطلاعات رسانه و حجم تقریبی را نمایش می‌دهد و فایل انتخاب‌شده را روی کامپیوتر شما ذخیره می‌کند.
@@ -45,22 +43,14 @@ AmigaNLoad یک برنامه دسکتاپ ویندوز برای دریافت و�
 
 | نسخه | مناسب برای | دانلود |
 |---|---|---|
-| **Setup.exe** | نصب معمولی برای کاربر فعلی ویندوز، همراه با میانبر دسکتاپ، منوی Start و حذف نصب | [دانلود AmigaNLoad Setup](https://github.com/amirhoseinteras/downloading-desktop/releases/latest/download/AmigaNLoad-Setup.exe) |
-| **Portable.zip** | اجرای برنامه بدون نصب؛ فایل ZIP را استخراج و AmigaNLoad.exe را اجرا کنید | [دانلود AmigaNLoad Portable](https://github.com/amirhoseinteras/downloading-desktop/releases/latest/download/AmigaNLoad-Portable.zip) |
+| **Setup.exe** | نصب معمولی برای کاربر فعلی ویندوز، همراه با میانبر دسکتاپ، منوی Start و حذف نصب | [دانلود AmigaNLoad Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
+| **Portable.zip** | اجرای برنامه بدون نصب؛ فایل ZIP را استخراج و AmigaNLoad.exe را اجرا کنید | [دانلود AmigaNLoad Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
 
 نسخه Portable فقط فایل اجرایی برنامه و دو تصویر موردنیاز آن را دارد؛ فایل‌های سورس، پوشه‌های ساخت، گزارش تست و ابزارهای غیرضروری داخل آن قرار نمی‌گیرند.
 
-## ارتقا از Downloading 3.1
+## نگهداری فایل‌ها
 
-نسخه 3.2 برای حفظ سازگاری، از پوشه نصب و کلید حذف نصب نسخه قبلی استفاده می‌کند. نصب نسخه جدید، فایل اجرایی قدیمی را جایگزین می‌کند و نام میانبرهای دسکتاپ و منوی Start به AmigaNLoad تغییر می‌کند.
-
-پوشه دانلود و تاریخچه قبلی برای حفظ فایل‌ها و سوابق، در همان مسیر باقی می‌مانند:
-
-~~~text
-%USERPROFILE%\Downloads\Downloading
-~~~
-
-پیش از نصب، برنامه قدیمی Downloading را ببندید. نصب یا حذف برنامه، فایل‌های دانلودشده شما را پاک نمی‌کند.
+فایل‌های دانلودشده در پوشه‌ای که انتخاب می‌کنید باقی می‌مانند. نصب یا حذف برنامه، فایل‌های دانلودشده شما را پاک نمی‌کند.
 
 ## پیش‌نیازها و محدودیت‌ها
 
@@ -87,7 +77,7 @@ python build_windows.py
 
 ## حریم خصوصی و امنیت
 
-تاریخچه دانلودها به‌صورت محلی ذخیره می‌شود و به سرویس ابری ارسال نمی‌شود. مسیر قدیمی تاریخچه حفظ شده تا اطلاعات نسخه Downloading از دست نرود.
+تاریخچه دانلودها به‌صورت محلی روی کامپیوتر شما ذخیره می‌شود و به سرویس ابری ارسال نمی‌شود.
 
 فایل‌های اجرایی ویندوز امضای دیجیتال ندارند و ممکن است Windows SmartScreen هشدار نمایش دهد. پیش از اجرا، سورس و اطلاعات انتشار را بررسی کنید و برای عبور از هشدار، محافظت امنیتی ویندوز را خاموش نکنید.
 
@@ -97,7 +87,7 @@ python build_windows.py
 - اجزای شخص ثالث: [THIRD_PARTY.md](THIRD_PARTY.md)
 - راهنمای امنیت: [SECURITY.md](SECURITY.md)
 - تاریخچه نسخه‌ها: [CHANGELOG.md](CHANGELOG.md)
-- گزارش مشکل و پیشنهاد: [GitHub Issues](https://github.com/amirhoseinteras/downloading-desktop/issues)
-- مخزن رسمی: [amirhoseinteras/downloading-desktop](https://github.com/amirhoseinteras/downloading-desktop)
+- گزارش مشکل و پیشنهاد: [GitHub Issues](https://github.com/AmirhoseiNx4/AnyDownload/issues)
+- مخزن رسمی: [amirhoseinteras/downloading-desktop](https://github.com/AmirhoseiNx4/AnyDownload)
 
 </div>

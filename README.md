@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="AmigaNLoad_header_logo.png" alt="AmigaNLoad" width="96">
+  <img src="AmigaNLoad_header_logo.png" alt="Any Download" width="96">
 </p>
 
-<h1 align="center">AmigaNLoad</h1>
+<h1 align="center">Any Download</h1>
 <p align="center"><strong>A compact Windows video and audio downloader.</strong></p>
 <p align="center">Paste a link. Choose a format. Set the quality. Download and keep it organized.</p>
 
@@ -22,7 +22,7 @@
 
 ## A straightforward downloader, without a complicated interface
 
-AmigaNLoad is a small Windows desktop application for downloading supported online video and audio. It uses yt-dlp to inspect a link, show available media information, and download the selected format to a folder on your computer.
+Any Download is a small Windows desktop application for downloading supported online video and audio. It uses yt-dlp to inspect a link, show available media information, and download the selected format to a folder on your computer.
 
 No account, subscription, or cloud library is required. The application runs on your Windows PC; an internet connection is needed to access the media source.
 
@@ -43,9 +43,9 @@ No account, subscription, or cloud library is required. The application runs on 
 The three image areas are reserved for real application screenshots. Replace these placeholders when the screenshots are supplied.
 
 <p align="center">
-  <img src="docs/screenshots/amiganload-main-placeholder.svg" alt="AmigaNLoad main window screenshot" width="32%">
-  <img src="docs/screenshots/amiganload-format-placeholder.svg" alt="AmigaNLoad video and audio quality selection screenshot" width="32%">
-  <img src="docs/screenshots/amiganload-history-placeholder.svg" alt="AmigaNLoad recent downloads screenshot" width="32%">
+  <img src="docs/screenshots/amiganload-main-placeholder.svg" alt="Any Download main window screenshot" width="32%">
+  <img src="docs/screenshots/amiganload-format-placeholder.svg" alt="Any Download video and audio quality selection screenshot" width="32%">
+  <img src="docs/screenshots/amiganload-history-placeholder.svg" alt="Any Download recent downloads screenshot" width="32%">
 </p>
 
 ## Download for Windows
@@ -54,8 +54,8 @@ The latest release is designed to present only two downloads:
 
 | Package | Choose this when | Download |
 | --- | --- | --- |
-| **Setup (.exe)** | You want a normal per-user installation with Desktop and Start Menu shortcuts and an uninstaller. | [AmigaNLoad Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
-| **Portable (.zip)** | You want to extract the archive and run AmigaNLoad.exe without installing it. | [AmigaNLoad Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
+| **Setup (.exe)** | You want a normal per-user installation with Desktop and Start Menu shortcuts and an uninstaller. | [Any Download Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
+| **Portable (.zip)** | You want to extract the archive and run AmigaNLoad.exe without installing it. | [Any Download Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
 
 The Portable archive contains only the application executable and its two required image assets. It does not include source code, build folders, test logs, or unrelated utilities.
 
@@ -88,7 +88,7 @@ The build script creates the Setup and Portable packages in the dist folder.
 
 ## Privacy and security
 
-AmigaNLoad does not upload your saved download history to a cloud service. The recent-download list is stored locally on your Windows PC.
+Any Download does not upload your saved download history to a cloud service. The recent-download list is stored locally on your Windows PC.
 
 The published Windows executables are not code-signed. Windows SmartScreen may display a warning. Review the source and release information before running downloaded files; do not disable Windows security protections to bypass a warning.
 

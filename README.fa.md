@@ -44,7 +44,7 @@ Any Download یک برنامه دسکتاپ ویندوز برای دریافت �
 | نسخه | مناسب برای | دانلود |
 |---|---|---|
 | **Setup.exe** | نصب معمولی برای کاربر فعلی ویندوز، همراه با میانبر دسکتاپ، منوی Start و حذف نصب | [دانلود Any Download Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe) |
-| **Portable.zip** | اجرای برنامه بدون نصب؛ فایل ZIP را استخراج و AmigaNLoad.exe را اجرا کنید | [دانلود Any Download Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
+| **Portable.zip** | اجرای برنامه بدون نصب؛ فایل ZIP را استخراج و فایل اجرایی برنامه را اجرا کنید | [دانلود Any Download Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip) |
 
 نسخه Portable فقط فایل اجرایی برنامه و دو تصویر موردنیاز آن را دارد؛ فایل‌های سورس، پوشه‌های ساخت، گزارش تست و ابزارهای غیرضروری داخل آن قرار نمی‌گیرند.
 

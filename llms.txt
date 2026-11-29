@@ -1,16 +1,16 @@
 # AmigaNLoad
 
-Compact open-source Windows video/audio downloader, formerly published as Downloading.
+Open-source Windows video and audio downloader.
 Version 3.2. Uses yt-dlp. Windows 10/11. GPL-3.0-or-later.
 
 ## Windows downloads
-- Setup: https://github.com/amirhoseinteras/downloading-desktop/releases/latest/download/AmigaNLoad-Setup.exe
-- Portable ZIP: https://github.com/amirhoseinteras/downloading-desktop/releases/latest/download/AmigaNLoad-Portable.zip
+- Setup: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Setup.exe
+- Portable ZIP: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AmigaNLoad-Portable.zip
 
-The latest release contains only these two downloadable packages. The Portable ZIP contains the executable and required image assets only.
+The latest release provides two downloadable packages. The Portable ZIP contains the executable and required image assets only.
 
 ## Features
-- Link paste and media metadata preview
+- Paste a link and preview media metadata
 - Video quality: Best, 1080p, 720p, 480p
 - Audio: MP3 320 kbps or best original audio
 - Estimated file size, progress percentage and transfer speed
@@ -26,8 +26,8 @@ The latest release contains only these two downloadable packages. The Portable Z
 - Published Windows executables are unsigned.
 
 ## Documentation and source
-- English: https://github.com/amirhoseinteras/downloading-desktop#readme
-- Persian: https://github.com/amirhoseinteras/downloading-desktop/blob/main/README.fa.md
-- Source: https://github.com/amirhoseinteras/downloading-desktop
-- License: https://github.com/amirhoseinteras/downloading-desktop/blob/main/LICENSE
-- Issues: https://github.com/amirhoseinteras/downloading-desktop/issues
+- English: https://github.com/AmirhoseiNx4/AnyDownload#readme
+- Persian: https://github.com/AmirhoseiNx4/AnyDownload/blob/main/README.fa.md
+- Source: https://github.com/AmirhoseiNx4/AnyDownload
+- License: https://github.com/AmirhoseiNx4/AnyDownload/blob/main/LICENSE
+- Issues: https://github.com/AmirhoseiNx4/AnyDownload/issues

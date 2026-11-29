@@ -1,4 +1,4 @@
-# Contributing to Downloading
+# Contributing to AmigaNLoad
 
 Thanks for improving an open-source project. Please open a focused issue describing a bug or suggested feature before making major changes.
 

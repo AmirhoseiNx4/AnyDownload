@@ -1,1 +1,5 @@
-yt-dlp>=2025.1
+yt-dlp==2026.10.21
+Pillow==13.0.0
+pystray==0.19.5
+pywin32==312; platform_system == "Windows"
+certifi==2026.7.22

@@ -1,0 +1,9 @@
+{
+  "start_with_windows": true,
+  "minimize_to_tray": true,
+  "pin_on_top": false,
+  "video_quality": "720p",
+  "audio_quality": "320 kbps",
+  "save_dir": "%DOWNLOADS%\\AnyDownload",
+  "youtube_browser": "chrome"
+}

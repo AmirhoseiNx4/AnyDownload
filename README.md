@@ -2,9 +2,9 @@
   <img src="AnyDownload.png" alt="AnyDownload" width="96">
 </p>
 
-<h1 align="center">AnyDownload</h1>
-<p align="center"><strong>A compact Windows video and audio downloader.</strong></p>
-<p align="center">Paste a link. Choose a format. Set the quality. Download and keep it organized.</p>
+<h1 align="center">AnyDownload 5.0</h1>
+<p align="center"><strong>A compact, self-contained Windows video and audio downloader.</strong></p>
+<p align="center">Paste a link, choose a format and quality, and save the result directly to your PC.</p>
 
 <p align="center">
   <a href="https://github.com/AmirhoseiNx4/AnyDownload/releases/latest"><strong>Download Setup</strong></a>
@@ -20,83 +20,65 @@
   <a href="https://img.shields.io/github/license/AmirhoseiNx4/AnyDownload"><img src="https://img.shields.io/github/license/AmirhoseiNx4/AnyDownload" alt="GPL-3.0-or-later"></a>
 </p>
 
-## A straightforward downloader, without a complicated interface
+## Features
 
-AnyDownload is a small Windows desktop application for downloading supported online video and audio. It uses yt-dlp to inspect a link, show available media information, and download the selected format to a folder on your computer.
+- Download supported video and audio URLs through yt-dlp.
+- Video choices: Original, 1080p, 720p, and 480p (depending on the source).
+- Audio choices: standard MP3 bitrates of 128, 192, 256, and 320 kbps, or original audio.
+- Pause, resume, and stop controls with progress, speed, and estimated size.
+- Optional browser-session selection for public YouTube verification when anonymous access is blocked (Firefox, Chrome, Edge, or Opera).
+- System-tray operation, minimize-to-tray, always-on-top, and a Windows startup setting.
+- Per-user settings and a consistent download folder on each Windows account.
 
-No account, subscription, or cloud library is required. The application runs on your Windows PC; an internet connection is needed to access the media source.
+## Windows downloads
 
-## What you can do
+The latest release contains exactly two packages:
 
-- **Paste or enter a link:** paste a URL from the clipboard or type it directly.
-- **Preview media details:** automatically check the link and estimate the download size when source metadata is available.
-- **Choose video quality:** Best, 1080p, 720p, or 480p.
-- **Download audio:** choose MP3 320 kbps or the best available original audio.
-- **Select where to save:** use the default folder or choose another location.
-- **Follow the progress:** see download percentage, transfer speed, and completion or error status.
-- **Keep a short history:** the app remembers the three most recent downloads, lets you retry a failed item, and opens a downloaded file when available.
-- **Use supported browser sessions:** for content that requires login, choose a detected Firefox, Edge, Chrome, Brave, Vivaldi, Chromium, Opera, or Opera GX profile.
-- **Stay compact:** a small, focused window keeps the main download controls together.
+| Package | Use it when |
+| --- | --- |
+| **[AnyDownload-Setup.exe](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AnyDownload-Setup.exe)** | You want a normal per-user installation, Desktop and Start Menu shortcuts, an uninstaller, and startup launch minimized to the tray on a fresh install. |
+| **[AnyDownload-Portable.exe](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AnyDownload-Portable.exe)** | You want one executable that runs without installation or sidecar files. |
 
-## Screenshots
+Both files are self-contained. FFmpeg 7.1 is bundled, so a separate Python or FFmpeg installation is not required.
 
-The three image areas are reserved for real application screenshots. Replace these placeholders when the screenshots are supplied.
+## User folders
 
-<p align="center">
-  <img src="docs/screenshots/amiganload-main-placeholder.svg" alt="AnyDownload main window screenshot" width="32%">
-  <img src="docs/screenshots/amiganload-format-placeholder.svg" alt="AnyDownload video and audio quality selection screenshot" width="32%">
-  <img src="docs/screenshots/amiganload-history-placeholder.svg" alt="AnyDownload recent downloads screenshot" width="32%">
-</p>
+- **Settings:** `%APPDATA%\\AnyDownload`
+- **Default downloads:** `%USERPROFILE%\Downloads\AnyDownload` (the local Downloads folder for the current Windows account).
 
-## Download for Windows
+The app creates the local Downloads folder and its `AnyDownload` subfolder automatically. Settings are per user and do not depend on the installation directory. The app migrates older `Data\\Roaming\\AnyDownload` settings and the former `Any Download` download folder without overwriting files with the same name.
 
-The latest release is designed to present only two downloads:
+Uninstalling the Setup package removes the application and shortcuts but keeps the user's settings and downloaded files.
 
-| Package | Choose this when | Download |
-| --- | --- | --- |
-| **Setup (.exe)** | You want a normal per-user installation with Desktop and Start Menu shortcuts and an uninstaller. | [AnyDownload Setup](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest) |
-| **Portable (.zip)** | You want to extract the archive and run the application executable without installing it. | [AnyDownload Portable](https://github.com/AmirhoseiNx4/AnyDownload/releases/latest) |
+## Requirements
 
-The Portable archive contains only the application executable and its two required image assets. It does not include source code, build folders, test logs, or unrelated utilities.
-
-### Download storage
-
-Downloaded media remains in the folder you choose. Installing or uninstalling the application does not delete your downloaded files.
-
-## Requirements and compatibility
-
-- Windows 10 or Windows 11.
-- The published Setup and Portable packages are self-contained Windows executables; Python is not required to run them.
-- Supported sites and available formats depend on yt-dlp and may change over time.
-- Some sites require a valid login session. Browser-cookie access is available for detected local browser profiles.
-- FFmpeg is optional and is not bundled. Some format merging and MP3 conversion operations require a separately installed FFmpeg.
+- Windows 10 or Windows 11, 64-bit.
+- Released binaries do not require Python or a separate FFmpeg installation.
+- Supported websites and available formats depend on yt-dlp and may change over time.
 - Use the application only for content you are legally permitted to download.
 
-## Run from source
+## Build from source
 
-For development, use Python 3.10 or newer with Tkinter.
+Use Python 3.12 on Windows. Install 7-Zip and Inno Setup 7.1.1, then run:
 
-~~~powershell
-python -m pip install -r requirements.txt
-python -m pip install pyinstaller
-python downloading.py
+```powershell
+python -m pip install -r requirements-build.txt
 python -m unittest discover -s tests -v
 python build_windows.py
-~~~
+```
 
-The build script creates the Setup and Portable packages in the dist folder.
+The build script downloads the pinned FFmpeg 7.1 Essentials archive when `FFMPEG_PATH` is not supplied, verifies its SHA-256, builds the single-file Portable executable, runs the bundled FFmpeg self-test, and compiles the Setup installer. You can set `FFMPEG_PATH` and `INNO_SETUP_COMPILER` to use local tools.
 
 ## Privacy and security
 
-AnyDownload does not upload your saved download history to a cloud service. The recent-download list is stored locally on your Windows PC.
+AnyDownload runs locally. It does not upload saved downloads or settings to an AnyDownload cloud service. Browser cookies are used only when the user selects a supported browser for the YouTube public-access fallback; never share browser profile data.
 
-The published Windows executables are not code-signed. Windows SmartScreen may display a warning. Review the source and release information before running downloaded files; do not disable Windows security protections to bypass a warning.
+The published Windows executables are currently unsigned. Windows SmartScreen may display a warning. Review the source and release information before running downloaded files; do not disable Windows security protections to bypass a warning.
 
 ## Project information
 
 - License: [GPL-3.0-or-later](LICENSE)
-- Third-party components: [THIRD_PARTY.md](THIRD_PARTY.md)
-- Security guidance: [SECURITY.md](SECURITY.md)
+- Third-party notices and bundled FFmpeg license: [THIRD_PARTY.md](THIRD_PARTY.md)
+- Security: [SECURITY.md](SECURITY.md)
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
-- Issues and feedback: [GitHub Issues](https://github.com/AmirhoseiNx4/AnyDownload/issues)
-- Source repository: [AmirhoseiNx4/AnyDownload](https://github.com/AmirhoseiNx4/AnyDownload)
+- Issues: [GitHub Issues](https://github.com/AmirhoseiNx4/AnyDownload/issues)

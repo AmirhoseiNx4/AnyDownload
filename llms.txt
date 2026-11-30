@@ -1,33 +1,15 @@
-# Any Download
+# AnyDownload
 
-Open-source Windows video and audio downloader.
-Version 3.2. Uses yt-dlp. Windows 10/11. GPL-3.0-or-later.
+AnyDownload is a GPL-3.0-or-later Windows 10/11 x64 desktop application for downloading supported video and audio sources using yt-dlp.
 
-## Windows downloads
-- Setup: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/Any Download-Setup.exe
-- Portable ZIP: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/Any Download-Portable.zip
-
-The latest release provides two downloadable packages. The Portable ZIP contains the executable and required image assets only.
-
-## Features
-- Paste a link and preview media metadata
-- Video quality: Best, 1080p, 720p, 480p
-- Audio: MP3 320 kbps or best original audio
-- Estimated file size, progress percentage and transfer speed
-- Custom output folder
-- Three-item recent history, retry and open downloaded file
-- Optional browser-session authentication for detected local profiles
-
-## Requirements and limitations
-- Windows 10 or Windows 11
-- FFmpeg is optional and not bundled; some merging and MP3 conversion tasks require it.
-- Website support depends on yt-dlp and changes over time.
-- Use only for content the user is legally allowed to download.
-- Published Windows executables are unsigned.
-
-## Documentation and source
-- English: https://github.com/AmirhoseiNx4/AnyDownload#readme
-- Persian: https://github.com/AmirhoseiNx4/AnyDownload/blob/main/README.fa.md
 - Source: https://github.com/AmirhoseiNx4/AnyDownload
-- License: https://github.com/AmirhoseiNx4/AnyDownload/blob/main/LICENSE
-- Issues: https://github.com/AmirhoseiNx4/AnyDownload/issues
+- Latest release: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest
+- Setup: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AnyDownload-Setup.exe
+- Portable: https://github.com/AmirhoseiNx4/AnyDownload/releases/latest/download/AnyDownload-Portable.exe
+- Settings: `%APPDATA%\\AnyDownload`
+- Default downloads: `%USERPROFILE%\Downloads\AnyDownload` (local Windows user Downloads folder).
+- Both packages are single EXE files. FFmpeg 7.1 is bundled; a separate FFmpeg installation is not required.
+- Setup is per-user, creates Desktop and Start Menu shortcuts, initializes the user's folders, and enables startup minimized to the tray on a fresh installation. Existing user settings are preserved.
+- The Portable build does not require installation and does not enable startup by default.
+- Runtime requirements: Windows 10/11 x64. Python is not required for released binaries.
+- Build: `python -m pip install -r requirements-build.txt`, then `python build_windows.py` on Windows with 7-Zip and Inno Setup available.
